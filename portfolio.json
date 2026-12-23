@@ -1,0 +1,27 @@
+{
+  "portfolio_value": 25000,
+  "risk_pct": 1.0,
+  "entry_price": 67000,
+  "stop_price": 63000,
+  "take_profit_rr": 2.0,
+  "win_rate": 0.55,
+  "avg_win": 900,
+  "avg_loss": 500,
+  "positions": [
+    {
+      "symbol": "BTC",
+      "weight": 0.5,
+      "daily_volatility": 0.03
+    },
+    {
+      "symbol": "ETH",
+      "weight": 0.3,
+      "daily_volatility": 0.04
+    },
+    {
+      "symbol": "SOL",
+      "weight": 0.2,
+      "daily_volatility": 0.055
+    }
+  ]
+}
